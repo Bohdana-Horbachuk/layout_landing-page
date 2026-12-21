@@ -1,6 +1,10 @@
-@import 'blocks/page.css';
-@import 'blocks/header.css';
-@import 'blocks/top-bar.css';
-@import 'blocks/icon.css';
-@import 'blocks/menu.css';
-@import 'blocks/nav.css';
+@use './utils/variables';
+@use './utils/mixins';
+
+
+@use 'blocks/page';
+@use 'blocks/header';
+@use 'blocks/top-bar';
+@use 'blocks/icon';
+@use 'blocks/menu';
+@use 'blocks/nav';

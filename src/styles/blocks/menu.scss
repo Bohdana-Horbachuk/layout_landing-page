@@ -1,0 +1,53 @@
+
+@use '../utils/mixins' as m;
+@use '../utils/variables' as v;
+
+.menu {
+  display: flex;
+  flex-direction: column;
+
+  box-sizing: border-box;
+  height: 100vh;
+
+  font-weight: 700;
+  text-transform: uppercase;
+
+  background-color: #d12d35;
+
+  &__top {
+    margin-bottom: 32px;
+  }
+
+  &__nav {
+    margin-bottom: 32px;
+  }
+
+  &__content {
+    @include m.content-padding-inline;
+  }
+
+  &__phone-number {
+    display: block;
+
+    margin-bottom: 16px;
+
+    font-size: 16px;
+    line-height: 27px;
+    color: v.$main-text-color;
+    text-decoration: none;
+  }
+
+  &__call-to-order {
+    display: block;
+
+    width: fit-content;
+    padding-bottom: 8px;
+    border-bottom: 1px solid v.$main-text-color;
+
+    font-size: 12px;
+    line-height: 16px;
+    color: v.$main-text-color;
+    text-decoration: none;
+    letter-spacing: 2px;
+  }
+}

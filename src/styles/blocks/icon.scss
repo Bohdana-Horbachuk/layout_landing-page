@@ -1,0 +1,24 @@
+.icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-size: cover;
+  &--phone {
+    background-image: url(/src/icons/Icon-Phone-call.png);
+  }
+
+  &--menu {
+    background-image: url(/src/icons/Icon-Burger-menu.png);
+  }
+
+  &--close {
+    background-image: url(/src/icons/Icon-Close.png);
+  }
+
+  @media (min-width: 576px) {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+

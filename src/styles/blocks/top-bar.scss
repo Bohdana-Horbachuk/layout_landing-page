@@ -1,0 +1,25 @@
+@use '../utils/mixins' as m;
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 24px;
+
+  &__logo {
+    display: flex;
+  }
+
+  &__icons {
+    display: flex;
+    gap: 24px;
+  }
+
+  @media (min-width: 576px) {
+    padding: 64px 72px;
+  }
+
+  @include m.content-padding-inline;
+}
+
+
