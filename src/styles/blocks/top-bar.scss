@@ -5,21 +5,29 @@
   align-items: center;
   justify-content: space-between;
   padding-block: 24px;
+  @include m.content-padding-inline;
+
+  @include m.on-tablet {
+    padding-block: 50px;
+    height: 65px;
+  }
+
+  &__logo--link {
+    display: flex;
+  }
 
   &__logo {
-    display: flex;
+    height: 46px;
+
+    @include m.on-tablet {
+    height: 65px;
+  }
   }
 
   &__icons {
     display: flex;
     gap: 24px;
   }
-
-  @media (min-width: 576px) {
-    padding: 64px 72px;
-  }
-
-  @include m.content-padding-inline;
 }
 
 

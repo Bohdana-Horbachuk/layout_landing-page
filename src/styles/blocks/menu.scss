@@ -16,6 +16,10 @@
 
   &__top {
     margin-bottom: 32px;
+
+    @include m.on-tablet {
+      margin-bottom: 0;
+    }
   }
 
   &__nav {
