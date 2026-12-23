@@ -1,23 +1,32 @@
+@use '../utils/mixins' as m;
+
 .icon {
   display: block;
   width: 24px;
   height: 24px;
   background-size: cover;
+
+  @include m.hover(transform, scale(1.2));
+
+  @include m.on-tablet {
+    width: 32px;
+    height: 32px;
+  }
+
   &--phone {
     background-image: url(/src/icons/Icon-Phone-call.png);
   }
 
   &--menu {
     background-image: url(/src/icons/Icon-Burger-menu.png);
+
+    &:hover {
+      background-image: url(/src/icons/Icon-Burger-menu-hover.png);
+    }
   }
 
   &--close {
     background-image: url(/src/icons/Icon-Close.png);
-  }
-
-  @media (min-width: 576px) {
-    width: 32px;
-    height: 32px;
   }
 }
 

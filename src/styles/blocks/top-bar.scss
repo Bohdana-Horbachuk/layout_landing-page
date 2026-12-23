@@ -19,6 +19,8 @@
   &__logo {
     height: 46px;
 
+    @include m.hover(transform, scale(1.2));
+
     @include m.on-tablet {
     height: 65px;
   }

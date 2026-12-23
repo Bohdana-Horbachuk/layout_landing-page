@@ -2,11 +2,31 @@
 
 .nav {
   &__link {
+    position: relative;
     font-size: 22px;
     line-height: 22px;
     color: v.$main-text-color;
     text-decoration: none;
     letter-spacing: 2px;
+
+    &::after {
+      content: '';
+
+      width: 100%;
+      position: absolute;
+      bottom: -8px;
+      height: 1px;
+      display: block;
+      background-color: v.$main-text-color;
+
+      transition: transform 0.3s;
+      transform: scale(0);
+      transform-origin: left;
+    }
+
+    &:hover::after {
+      transform: scale(1);
+    }
   }
 
   &__list {
